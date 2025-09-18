@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        #nav{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid;
+            margin: 0 70px;
+            width: auto;
+        }
+        #nav_ul{
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+        #table1{
+            margin-top: 20px;
+            border: 2px solid;
+        }
+        .rows{
+            border: 2px solid;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav id = "nav">
+            <ul id="nav_ul">
+                <li>Home</li>
+                <li>sdbfih</li>
+                <li>vhbeif</li>
+                <li>vjboeb</li>
+                <li>reguhv</li>
+                <li>vnoefni</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <table id="table1" style="padding: 20px;">
+                <tr class="rows">
+                    <th>sdv venvoerje</th>
+                    <th>dsjcevnnvevbelfj</th>
+                </tr>
+                <tr class="rows">
+                    <td>Nwdjcboe</td>
+                    <td>Nwdjcboe</td>
+                </tr>
+                <tr class="rows">
+                    <td>Nwdjcboe</td>
+                    <td>Nwdjcboe</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="section3">
+            <div class="text">wdcbfv</div>
+            <div class="text">vvneienv</div>
+            <div class="text">wpcinebpfv</div>
+        </section>
+    </main>
+
+
+    <script>
+        let nav_ul_1 = document.body.querySelector("#nav_ul").childNodes[1];
+        let nav_ul = document.body.querySelector("#nav_ul");
+        nav_ul_1.style.color = "red";
+
+
+        let table1= document.querySelector("#table1")
+
+
+        let section3 = document.body.querySelector("#section3");
+        section3.style.marginTop= "20px"
+        section3.style.border= "5px solid"
+        section3.style.fontSize= "40px"
+        section3.style.fontFamily= "Segoe Ui"
+        section3.style.fontWeight= "600"
+        section3.children[0].style.color = "green"
+        section3.children[2].style.color = "green"
+
+
+        let lis = document.body.getElementsByTagName("li") 
+        Array.from(lis).forEach(li => {
+
+            li.style.fontSize = "20px"
+            li.style.backgroundColor = "cyan"
+        })
+
+
+        console.log(table1.matches("#table1"));
+        console.log(lis[3].closest("#nav"));
+
+        let text = document.querySelector(".text");
+
+        console.log(section3.contains(text));
+        
+
+    </script>
+</body>
+</html>

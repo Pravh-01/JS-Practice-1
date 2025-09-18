@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+
+    <style>
+        .off {
+            color: black;
+            background-color: white;
+        }
+
+        .on {
+            color: white;
+            background-color: black;
+        }
+
+        .bulbOn {
+            background-color: white;
+            box-shadow: 0 0 200px 100px white;
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <div class="container" style="border: 2px solid;">
+        <div class="box" data-div1="div1">
+            <p>Siuuuuuuuuuuu</p>
+        </div>
+        <div class="box1" data>
+            <p>Lorem ipsum dolor sit.</p>
+        </div>
+    </div>
+    <div id="d2" style="border: 2px solid; margin-top: 20px;">
+        @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+    </div>
+
+    <!-- kush to kaand kiya hai -->
+    <script>
+        let i = 0;
+
+        function maker(left) {
+
+            let gola = document.createElement('div')
+            i++;
+            gola.id = `gola${i}`
+            document.body.append(gola)
+            gola.style = `margin-top: 20px;
+            border: 2px solid;
+            width: 80px;
+            height: 80px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 64px; margin-left: ${left}px`
+
+            let btnx = document.createElement('button')
+            btnx.innerHTML = "ON"
+
+            let body = document.body;
+
+            gola.appendChild(btnx)
+            
+
+            gola.onclick = () => {
+                if (body.classList.contains("off")) {
+                    body.classList.toggle("off");
+                    bulbOn();
+                }
+
+                else {
+                    body.classList.toggle("on");
+                    gola.classList.toggle("bulbOn");
+                    bulbOff();
+                }
+            }
+        }
+
+        maker(100);
+        maker(500);
+        maker(200);
+        maker(700);
+        maker(400);
+        maker(900);
+        maker(600);
+
+    </script>
+
+</body>
+
+<!-- <script>
+
+        let div1 = document.querySelector(".box");
+        console.log(div1.textContent);
+        console.log(div1.innerHTML);
+        console.log(div1.outerHTML);
+        console.log(div1.tagName);
+        
+        // div1.hidden = "true";
+
+        div1.setAttribute("style", "border: 3px solid; margin: 20px;")
+        console.log(div1.hasAttribute("style"));
+        console.log(div1.getAttribute("style"));
+        div1.removeAttribute("data-div1")
+        console.log(div1.attributes);
+
+
+        let div2 = document.createElement('div')
+        div2.className = "alert"
+        div2.innerHTML = '<p style = "font-size: 20px; font-weight: 700;">I am created by Js script</p>'
+
+        document.body.querySelector(".container").append(div2)
+
+        document.body.querySelector(".container").prepend("wdcbivbirvbo")
+        document.body.querySelector(".alert").before("qwertyuiopasdfghjklzxcvbnm")
+        document.body.querySelector(".alert").after("qwertyuiopasdfghjklzxcvbnm")
+        
+        let div3 = document.createElement('div')
+        div3.className = "div3"
+        div3.innerHTML = '<p style = "font-size: 30px; font-weight: 700;">The Div2 Replaced With Div3</p>'
+
+        div2.replaceWith(div3)
+
+    </script> -->
+
+<!-- <script>
+        let div1 = document.querySelector(".container")
+
+        div1.insertAdjacentHTML("beforebegin", '<p style="background-color: yellow;">asdfghjklkjhgfdsasdfghjk</p>')
+        div1.insertAdjacentHTML("afterbegin", '<p style="background-color: blue;">asdfghjklkjhgfdsasdfghjk</p>')
+        div1.insertAdjacentHTML("beforeend", '<p style="background-color: lime;">asdfghjklkjhgfdsasdfghjk</p>')
+        div1.insertAdjacentHTML("afterend", '<p style="background-color: red;">asdfghjklkjhgfdsasdfghjk</p>')
+
+        
+        let div2 = document.createElement('div')
+        div2.className= "c2"
+        div2.innerHTML = '<p style="border: 2px solid; margin: 30px; ">############################ <p>'
+        div1.append(div2);
+
+        let divdiv = document.getElementById("d2")
+        divdiv.className = "divdiv";
+        // divdiv.style.color = "green"
+        // divdiv.remove()
+
+        divdiv.classList.add("all-@")
+        // divdiv.classList.remove("divdiv")
+        // divdiv.classList.toggle("all-@")
+        console.log(divdiv.classList.contains("all-@"));
+    
+    </script> -->
+
+<!-- <script>
+        let div1 = document.querySelector(".container") ;
+        
+        function getRandomColor(){
+            let v1 = Math.ceil(0 + Math.random()*255);
+            let v2 = Math.ceil(0 + Math.random()*255);
+            let v3 = Math.ceil(0 + Math.random()*255);
+            return(`rgb(${v1}, ${v2}, ${v3})`)
+        }
+
+        // let timeId = setInterval(() => {
+        //     document.body.style.background = getRandomColor()
+        //     document.body.style.color = getRandomColor()
+        // }, 1000);
+
+        
+        let div2 = document.body.querySelector("#d2")
+        
+        let btn1 = document.createElement('span')
+        btn1.innerHTML = '<button style="margin: 20px; background-color: inherit;">Randomize Color</button>'
+        
+        let btn2 = document.createElement('span')
+        btn2.innerHTML = '<button style="margin: 20px; background-color: inherit;">Color reset</button>'
+        
+        let btn3 = document.createElement('span')
+        btn3.innerHTML = '<button style="margin: 20px; background-color: inherit;">Text-Color Change</button>'
+        
+        div2.insertAdjacentElement("afterend", btn3)
+        div2.insertAdjacentElement("afterend", btn2)
+        div2.insertAdjacentElement("afterend", btn1)
+
+        // btn1.addEventListener("click", () => {
+        //     document.body.style.color = getRandomColor();
+        // })
+
+        btn1.onclick = () => {
+            document.body.style.backgroundColor = getRandomColor();
+        }
+        btn2.onclick = () => {
+            document.body.style.backgroundColor = "white";
+            document.body.style.color = "black";
+        }
+        btn3.onclick = () => {
+            document.body.style.color = getRandomColor();
+        }
+        
+        document.addEventListener("" , (e) => {
+            console.log(`Key: ${e.key}\nKeycode: ${e.keyCode}`)
+        })
+        
+        
+
+    </script> -->
+
+<!-- <script>
+        setInterval(() => {
+            console.log(document.body.children)
+        }, 5000);
+    </script> -->
+
+</html>

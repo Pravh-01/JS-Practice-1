@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let obj = { 
+            name: "Pravh", 
+            age: 20, 
+            skill: "Nothing"
+        };
+
+
+        let keys = Object.keys(obj);
+
+        for (let i = 0; i < keys.length; i++) {
+            let key = keys[i];
+            console.log(key + ": " + obj[key]);
+        }
+
+        console.log("")
+        // ________________________________________________________________
+
+        for (const key in obj) {
+            const element = obj[key];
+            console.log(`${key} : ${element}`)
+        }
+
+        // ________________________________________________________________
+
+        a = false;
+
+        while (a == false) {
+            
+            prime = prompt("Enter Numeric Seven: ")
+
+            if (prime != 7) {
+                alert("Try Again")
+                a = false
+            }
+
+            else {
+                alert("Thanks for Donating 100$");
+                a = true;
+            }
+        }
+
+        // ________________________________________________________________
+
+        let a = [1,3,5,7,11]
+        let sum = 0;
+        for(const i in a){
+            sum += a[i]
+        }
+        mean = sum / (a.length)
+
+        console.log(a.length)
+        console.log("sum : "+sum+"\nmean : "+mean)
+
+    </script>
+</body>
+
+</html>

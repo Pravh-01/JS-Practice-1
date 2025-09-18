@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // let size = parseInt(prompt("Enter Number of Numbers: "))
+        // let a = [];
+        // for (let i = 0; i < size; i++) {
+        //     a[i] = parseInt(prompt(`a[${i}]: `))
+        // }
+
+        // const add = (e1, e2) => {
+        //     return e1 + e2
+        // }
+        // alert(`Sum: ${a.reduce(add)}`);
+
+        // // ========================================================
+
+        let num = 25;
+        let a = []
+        a[0] = num;
+        while (num-- > 0) {
+            a.push(num)
+        }
+
+        //console.log(a);
+        // ========================================================
+
+        function div5(element) {
+            if (element % 5 == 0) {
+                return element
+            }
+        }
+
+        let a5 = a.filter(div5)
+        console.log(a5);
+
+        // ========================================================
+
+
+        let a5sqr = [];
+
+        for (let i = 0; i < a5.length; i++) {
+            a5sqr[i] = a5[i] ** 2;
+        }
+
+        console.log(a5sqr)
+        // ========================================================
+
+        const fact = (a, b) => {
+            return a * b;
+        }
+
+        let n = parseInt(prompt(("Enter Number: ")))
+        let arr = [];
+
+        arr[0] = n; // add n to the first index
+
+        while (n-- > 1) { // add rest of the numbers to rest of the indices
+
+            arr.push(n)
+        }
+
+        alert(`${arr.reduce(fact)}`) // return factorial, by recursive a*b in the array
+        
+        // ========================================================
+
+        
+
+
+    </script>
+</body>
+
+</html>

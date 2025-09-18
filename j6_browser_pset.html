@@ -1,0 +1,25 @@
+<html>
+
+<body>
+    <script>
+        let age = parseInt(prompt("Enter Age: "))
+
+        let confirmed = confirm(`Is Age = ${age} correct? `)
+
+        if (confirmed) {
+            if (age >= 18) {
+                alert("You can Drive with License")
+            }
+            else if (age >= 4) {
+                location.href = "https://www.google.com/search?q=fool+means&rlz=1C1GCEA_enIN1131IN1131&oq=fool+means&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCjMxODcyMWowajeoAgCwAgA&sourceid=chrome&ie=UTF-8"
+                alert("You can't Drive")
+            }
+            else if (age < 0) console.error("Negative Age")
+        }
+
+        let color = prompt("Enter Color: ");
+        document.body.style.backgroundColor = color;
+    </script>
+</body>
+
+</html>

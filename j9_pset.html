@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>j9 pset</title>
+</head>
+
+<body>
+
+    <script>
+
+        
+        let p1 = new Promise((resolve, reject) => {
+            setTimeout(() => {
+
+                let getLink = prompt("Enter Link");
+                let script = document.createElement("script")
+
+                if(getLink.endsWith(".js")){
+                    script.src = `${getLink}`;
+                    document.head.append(script)
+                    resolve("script loaded")
+                }
+                else{
+                    reject("Reload")
+                }
+            }, 1000);
+        })
+    
+        p1.then(alert);
+
+        p1.catch((err) => {
+            alert("reload")
+        })
+
+
+        // const loaded = () => {
+        //     return new Promise((resolve, reject) => {
+        //         resolve();
+        //         alert("Loaded")
+        //     })
+        // }
+
+        // (async function load(link, callBack) {
+        //     let script = document.createElement("script")
+        //     script.src = link;
+        //     document.head.append(script)
+        //     script.onload = await callBack();
+        // }) ("j4_strings_pset.js", loaded)
+
+    </script>
+</body>
+
+</html>
